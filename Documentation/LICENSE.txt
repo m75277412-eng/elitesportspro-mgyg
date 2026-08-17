@@ -1,0 +1,30 @@
+EliteSports Pro License Agreement
+
+Copyright © 2026 EliteSports Pro.
+All Rights Reserved.
+
+This project is protected by copyright.
+
+Standard License
+----------------
+The buyer may:
+- Use the project for a website.
+- Modify and customize the project.
+- Publish the customized website.
+
+The buyer may NOT:
+- Redistribute the original source files as a template.
+- Resell or sublicense the original project unless an exclusive/resale license is explicitly purchased.
+- Claim authorship of the original source code.
+
+Exclusive Sale / Transfer
+-------------------------
+If this project is sold with exclusive rights, the seller will stop selling the same
+version of the project after the sale. The exact scope of exclusivity, resale rights,
+and ownership transfer must be stated in the written sales agreement.
+
+Developer:
+EliteSports Pro Team
+
+Email:
+mg3901247@gmail.com
